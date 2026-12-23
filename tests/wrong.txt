@@ -1,0 +1,8 @@
+chat-url("viber", "+44 20 7946 0958")	no app is called `viber`
+chat-url("whatsapp", "020 7946 0958")	write the country code
+chat-url("whatsapp", "+44 20 7")	it has 5 digits
+chat-url("whatsapp", "+44 20 SHOP")	write digits only
+chat-url("whatsapp", "+0 20 7946 0958")	no country code starts with 0
+chat-url("signal", "+44 20 7946 0958", message: "Hi")	cannot carry a message
+chat-url("telegram", "https://t.me/some_name")	without the address of the site
+chat-url("messenger", "@")	is empty
