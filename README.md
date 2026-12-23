@@ -13,6 +13,8 @@ Questions? #chat-link("whatsapp", "+44 20 7946 0958")
 
 ![A table card in English and Arabic with a QR code that opens a WhatsApp chat](docs/example.png)
 
+The [source of this card](docs/example.typ).
+
 Write the number and the message as you would write them anywhere. Spaces, hyphens and
 brackets are taken out, Arabic and Persian digits are read, and the message is encoded in
 any language, with emoji and new lines. A number that cannot be right stops the document

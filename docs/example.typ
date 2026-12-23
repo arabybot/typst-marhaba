@@ -1,4 +1,4 @@
-#import "/src/lib.typ": chat-link, chat-qr
+#import "@preview/marhaba:0.1.0": chat-link, chat-qr
 #set page(width: 15cm, height: 8.4cm, margin: 0pt, fill: rgb("#0f3d3a"))
 #set text(font: ("Noto Sans", "Noto Sans Arabic"), fill: white)
 #grid(
